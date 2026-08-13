@@ -1,4 +1,4 @@
-# Bizlution FMS — 會議室管理系統
+# Bizlution FMS — 會議室管理系統Frontend
 
 依 Bizlution FMS 截圖實作的完整專案：**HTML + CSS 前端** ＋ **FastAPI + PostgreSQL 後端**。外觀以 [Tabler](https://tabler.io) 5（MIT License，公開 CDN）為底，Bizlution FMS 風格微調在 `assets/css/app.css`。
 
